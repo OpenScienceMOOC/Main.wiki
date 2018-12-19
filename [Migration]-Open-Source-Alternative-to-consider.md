@@ -10,10 +10,15 @@ world. We could also consider to promote alternative on our proprietary platform
 
 | Application name | Alternative To | ... | License | Website |
 | :-- | :-- | :-- | :-- | :-- |
-| Diaspora | Facebook |
+| Diaspora | Facebook | ... | AGPL-3.0-or-later | https://diasporafoundation.org/ |
 | GitLab | GitHub |
 | NextCloud | Google Drive |
 | Mattermost | Slack |
 | Riot.im | Slack |
 | Mailman | Tiny Letter |
 | Mastodon | Twitter |
+
+**Notes**
+
+[List of SPDX License codes ](https://spdx.org/licenses/) - *It should be use instead of writing the whole license name*
+
