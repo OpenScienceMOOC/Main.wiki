@@ -12,10 +12,13 @@ world. We could also consider to promote alternative on our proprietary platform
 | :-- | :-- | :-- | :-- | :-- |
 | Diaspora | Facebook | ... | AGPL-3.0-or-later | https://diasporafoundation.org/ |
 | GitLab | GitHub |
+| Collabora Online | Google Docs |
+| OnlyOffice | Google Docs |
 | NextCloud | Google Drive |
 | Mattermost | Slack |
 | Riot.im | Slack |
 | Mailman | Tiny Letter |
+| Sympa | Tiny Letter | ... | GPL-2.0-or-later | https://www.sympa.org/ |
 | Mastodon | Twitter |
 
 **Notes**
