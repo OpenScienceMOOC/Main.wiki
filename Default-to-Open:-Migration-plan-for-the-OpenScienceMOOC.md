@@ -19,10 +19,10 @@ world. We could also consider to promote alternative on our proprietary platform
 | NextCloud | Google Drive | AGPL-3.0-only | https://nextcloud.com |
 | Gitter | Slack | MIT | https://gitter.im |
 | Mattermost | Slack | MIT, Apache-2.0 or AGPL-3.0-only | https://mattermost.com/ |
-| Riot.im | Slack | Apache-2.0 | https://riot.im |
+| Matrix (Synapse) | Slack | Apache-2.0 | https://matrix.org [<a href="#matrix">2</a>] |
 | Mailman | Tiny Letter | GPL-2.0-or-later | https://list.org/ |
 | Sympa | Tiny Letter |  GPL-2.0-or-later | https://www.sympa.org/ |
-| Mastodon | Twitter | AGPL-3.0-or-later | https://mastodon.social [<a href="#mastodon">2</a>] |
+| Mastodon | Twitter | AGPL-3.0-or-later | https://mastodon.social [<a href="#mastodon">3</a>] |
 
 <!-- TEMPLATE: copy/paste this table to save time :) 
 || App1  | App 2 | ... |
@@ -35,4 +35,6 @@ world. We could also consider to promote alternative on our proprietary platform
 
 <a name="license">1</a>: https://spdx.org/licenses/ - *Use SPDX license codes instead of license names*
 
-<a name="mastodon">2</a>: This is the official instance but you could use an other one if you like. Mastodon is a decentralized platform. That mean every instance can communicate with each other but aren't necessarily managed by the same person.
+<a name="license">2</a>: https://matrix.org/docs/projects/try-matrix-now.html - Here's a list of clients suggested by the Matrix team.
+
+<a name="mastodon">3</a>: This is the official instance but you could use an other one if you like. Mastodon is a decentralized platform. That mean every instance can communicate with each other but aren't necessarily managed by the same person.
