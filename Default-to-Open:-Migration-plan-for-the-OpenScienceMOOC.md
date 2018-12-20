@@ -1,5 +1,3 @@
-# Default to Open: Migration plan for the OpenScienceMOOC 
-
 This document will serve to help us planning the migration to a more open workflow.
 
 [See issue related to that topic](https://github.com/OpenScienceMOOC/Main/issues/17)
