@@ -37,4 +37,4 @@ world. We could also consider to promote alternative on our proprietary platform
 
 <a name="license">2</a>: https://matrix.org/docs/projects/try-matrix-now.html - Here's a list of clients suggested by the Matrix team.
 
-<a name="mastodon">3</a>: This is the official instance but you could use an other one if you like. Mastodon is a decentralized platform. That mean every instance can communicate with each other but aren't necessarily managed by the same person.
+<a name="mastodon">3</a>: This is the official instance but you can use an other one if you like. Mastodon is a decentralized platform. That mean every instance can communicate with each other but aren't necessarily managed by the same person.
