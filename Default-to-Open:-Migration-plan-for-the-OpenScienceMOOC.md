@@ -14,8 +14,8 @@ world. We could also consider to promote alternative on our proprietary platform
 | :-- | :-- | :-- | :-- |
 | Diaspora | Facebook | AGPL-3.0-or-later | https://diasporafoundation.org/ |
 | GitLab | GitHub | | https://gitlab.com/ |
-| Collabora Online | Google Docs |
-| OnlyOffice | Google Docs |
+| Collabora CODE | Google Docs | MPL-2.0 and GPL-3.0-or-later | https://www.collaboraoffice.com |
+| OnlyOffice | Google Docs | AGPL-3.0-only | https://onlyoffice.org |
 | NextCloud | Google Drive |
 | Gitter | Slack | | https://gitter.im |
 | Mattermost | Slack |
