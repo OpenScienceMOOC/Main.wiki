@@ -12,7 +12,7 @@ world. We could also consider to promote alternative on our proprietary platform
 
 ## List of Alternatives
 
-| Application name | Alternative To | License | Website |
+| Application name | Alternative To | License [<a href="#license">1</a>] | Website |
 | :-- | :-- | :-- | :-- |
 | Diaspora | Facebook | AGPL-3.0-or-later | https://diasporafoundation.org/ |
 | GitLab | GitHub |
@@ -36,5 +36,5 @@ world. We could also consider to promote alternative on our proprietary platform
 
 **Notes**
 
-[List of SPDX License codes ](https://spdx.org/licenses/) - *It should be use instead of writing the whole license name*
+<a name="license">1</a>: https://spdx.org/licenses/ - *Use SPDX license codes instead of license names*
 
