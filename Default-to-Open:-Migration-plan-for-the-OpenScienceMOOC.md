@@ -24,13 +24,11 @@ world. We could also consider to promote alternative on our proprietary platform
 | Sympa | Tiny Letter |  GPL-2.0-or-later | https://www.sympa.org/ |
 | Mastodon | Twitter | AGPL-3.0-or-later | https://mastodon.social [<a href="#mastodon">2</a>] |
 
-## Open Source vs. Alternative
-
 <!-- TEMPLATE: copy/paste this table to save time :) 
-| | Open Source Application Name | Proprietary Application name |
-| :--- | :--- | :--- |
-| feature 1 | | |
-| Feature 2 | | |
+|| App1  | App 2 | ... |
+|:--- | :--- | :--- | :--- |
+| Feature 1 | ... | ... | ... |
+| Feature 2 | ... | ... | ... |
 -->
 
 **Notes**
