@@ -13,16 +13,16 @@ world. We could also consider to promote alternative on our proprietary platform
 | Application name | Alternative To | License [<a href="#license">1</a>] | Website |
 | :-- | :-- | :-- | :-- |
 | Diaspora | Facebook | AGPL-3.0-or-later | https://diasporafoundation.org/ |
-| GitLab | GitHub | | https://gitlab.com/ |
+| GitLab | GitHub | MIT | https://gitlab.com/ |
 | Collabora CODE | Google Docs | MPL-2.0 and GPL-3.0-or-later | https://www.collaboraoffice.com |
 | OnlyOffice | Google Docs | AGPL-3.0-only | https://onlyoffice.org |
-| NextCloud | Google Drive |
-| Gitter | Slack | | https://gitter.im |
-| Mattermost | Slack |
-| Riot.im | Slack | | https://riot.im |
-| Mailman | Tiny Letter |
+| NextCloud | Google Drive | AGPL-3.0-only | https://nextcloud.com |
+| Gitter | Slack | MIT | https://gitter.im |
+| Mattermost | Slack | MIT, Apache-2.0 or AGPL-3.0-only | https://mattermost.com/ |
+| Riot.im | Slack | Apache-2.0 | https://riot.im |
+| Mailman | Tiny Letter | GPL-2.0-or-later | https://list.org/ |
 | Sympa | Tiny Letter |  GPL-2.0-or-later | https://www.sympa.org/ |
-| Mastodon | Twitter | | https://mastodon.social [<a href="#mastodon">2</a>] |
+| Mastodon | Twitter | AGPL-3.0-or-later | https://mastodon.social [<a href="#mastodon">2</a>] |
 
 ## Open Source vs. Alternative
 
