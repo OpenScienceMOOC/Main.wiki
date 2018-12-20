@@ -13,15 +13,16 @@ world. We could also consider to promote alternative on our proprietary platform
 | Application name | Alternative To | License [<a href="#license">1</a>] | Website |
 | :-- | :-- | :-- | :-- |
 | Diaspora | Facebook | AGPL-3.0-or-later | https://diasporafoundation.org/ |
-| GitLab | GitHub |
+| GitLab | GitHub | | https://gitlab.com/ |
 | Collabora Online | Google Docs |
 | OnlyOffice | Google Docs |
 | NextCloud | Google Drive |
+| Gitter | Slack | | https://gitter.im |
 | Mattermost | Slack |
-| Riot.im | Slack |
+| Riot.im | Slack | | https://riot.im |
 | Mailman | Tiny Letter |
 | Sympa | Tiny Letter |  GPL-2.0-or-later | https://www.sympa.org/ |
-| Mastodon | Twitter |
+| Mastodon | Twitter | | https://mastodon.social [<a href="#mastodon">2</a>] |
 
 ## Open Source vs. Alternative
 
@@ -36,3 +37,4 @@ world. We could also consider to promote alternative on our proprietary platform
 
 <a name="license">1</a>: https://spdx.org/licenses/ - *Use SPDX license codes instead of license names*
 
+<a name="mastodon">2</a>: This is the official instance but you could use an other one if you like. Mastodon is a decentralized platform. That mean every instance can communicate with each other but aren't necessarily managed by the same person.
