@@ -31,6 +31,15 @@ world. We could also consider to promote alternative on our proprietary platform
 | Feature 2 | ... | ... | ... |
 -->
 
+|| GitHub  | GitLab | 
+|:--- | :--- | :--- |
+| Integrate build system (CI) | no  | yes |
+| Private repository | yes (paid version) | yes |
+| Third-party sign-in | no | yes (GitHub, Twitter, Google, BitBucket) |
+| Webhosting | yes (only Jekyll) | yes (lot of choice) |
+| Wiki | yes | yes |
+
+
 **Notes**
 
 <a name="license">1</a>: https://spdx.org/licenses/ - *Use SPDX license codes instead of license names*
