@@ -34,7 +34,8 @@ world. We could also consider to promote alternative on our proprietary platform
 || GitHub  | GitLab | 
 |:--- | :--- | :--- |
 | Integrate build system (CI) | no  | yes |
-| Private repository | yes (paid version) | yes |
+| Bug & issue tracking | yes | yes |
+| Private repository | yes (paid version) | yes (all version) |
 | Third-party sign-in | no | yes (GitHub, Twitter, Google, BitBucket) |
 | Webhosting | yes (only Jekyll) | yes (lot of choice) |
 | Wiki | yes | yes |
