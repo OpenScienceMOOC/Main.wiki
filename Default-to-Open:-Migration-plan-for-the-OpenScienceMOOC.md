@@ -24,21 +24,9 @@ world. We could also consider to promote alternative on our proprietary platform
 | Sympa | Tiny Letter |  GPL-2.0-or-later | https://www.sympa.org/ |
 | Mastodon | Twitter | AGPL-3.0-or-later | https://mastodon.social [<a href="#mastodon">3</a>] |
 
-<!-- TEMPLATE: copy/paste this table to save time :) 
-|| App1  | App 2 | ... |
-|:--- | :--- | :--- | :--- |
-| Feature 1 | ... | ... | ... |
-| Feature 2 | ... | ... | ... |
--->
 
-|| GitHub  | GitLab | 
-|:--- | :--- | :--- |
-| Integrate build system (CI) | no  | yes |
-| Bug & issue tracking | yes | yes |
-| Private repository | yes (paid version) | yes (all version) |
-| Third-party sign-in | no | yes (GitHub, Twitter, Google, BitBucket) |
-| Webhosting | yes (only Jekyll) | yes (lot of choice) |
-| Wiki | yes | yes |
+
+
 
 
 **Notes**
