@@ -22,6 +22,7 @@ world. We could also consider to promote alternative on our proprietary platform
 | Matrix (Synapse) | Slack | Apache-2.0 | https://matrix.org [<a href="#matrix">2</a>] |
 | Zulip | Slack | Apache-2.0 | https://zulipchat.com |
 | Mailman | Tiny Letter | GPL-2.0-or-later | https://list.org/ |
+| Mailtrain | Tiny Letter | GPL-3.0-or-later | https://mailtrain.org/ |
 | Sympa | Tiny Letter |  GPL-2.0-or-later | https://www.sympa.org/ |
 | Mastodon | Twitter | AGPL-3.0-or-later | https://mastodon.social [<a href="#mastodon">3</a>] |
 
