@@ -2,11 +2,15 @@
 | ----------- | -------- | ----- | ------- | --------------- | ------ | ------- |
 | Certificate | Y        | Y     | ?       | ?               | ?      | ?       | 
 | Forum / QA  | ?        | ?     | Y       | N               | Y      | Y       |
-| Quiz        | ?        | ?     | Y       | Y (1) | Y      | Y (1)      |
+| Quiz        | ?        | ?     | Y       | Y (2) | Y      | Y (2)      |
 | Markdown    | ?        | ?     | ?       | Y               | ?      | ?       |
 | Open Source | N        | N     | Y       | Y               | Y      | N       |
 | Self-Hosted | N        | N     | Y       | Y               | Y      | N       |
 
 
+
+---
+
 (1) read more at https://www.hibbittsdesign.org/blog/
+
 (2) e.g. via H5P https://h5p.org/
