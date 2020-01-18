@@ -12,6 +12,6 @@
 
 ---
 
-(1) read more at https://www.hibbittsdesign.org/blog/
-(2) e.g. via H5P https://h5p.org/
-(3) with a plugin
+* (1) read more at https://www.hibbittsdesign.org/blog/
+* (2) e.g. via H5P https://h5p.org/
+* (3) with a plugin
