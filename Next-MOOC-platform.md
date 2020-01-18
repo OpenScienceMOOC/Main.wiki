@@ -2,7 +2,7 @@
 | ------------------ | -------- | ----- | ------- | ------------------- | ------ | ------- |
 | Certificate        | Y        | Y     | Y       | N                   | Y      | Y       | 
 | Forum / QA         | ?        | ?     | Y       | N                   | Y      | Y       |
-| Quiz               | ?        | ?     | Y       | Y (2)               | Y      | Y (2)   |
+| Quiz               | Y        | ?     | Y       | Y (2)               | Y      | Y (2)   |
 | Markdown           | ?        | ?     | Y (3)   | Y                   | Y      | Y       |
 | Open Source        | N        | N     | Y       | Y                   | Y      | N       |
 | Self-Hosted        | N        | N     | Y       | Y                   | Y      | N       |
