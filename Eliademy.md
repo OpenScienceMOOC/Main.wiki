@@ -1,5 +1,5 @@
 ## Shutdown
-- read all about it at https://www.linkedin.com/pulse/qa-eliademy-shutdown-sotirios-makrygiannis/
+1. Read all about it at https://www.linkedin.com/pulse/qa-eliademy-shutdown-sotirios-makrygiannis/
 
 2. What happens to my courses and student data?
 
