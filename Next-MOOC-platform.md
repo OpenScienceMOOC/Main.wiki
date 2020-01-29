@@ -7,6 +7,7 @@
 | Open Source        | N        | N     | Y       | Y                   | Y      | N       |
 | Self-Hosted        | N        | N     | Y       | Y                   | Y      | N       |
 | Commercial hosting | n/a      | n/a   | Y       | N                   | Y      | n/a     |
+| Export function    | ?        | ?     | ?       | ?                   | Y      | ?       |
 
 
 
