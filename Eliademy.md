@@ -12,4 +12,4 @@ pros:
 - we secure user data and contacts to keep those people engaged in our future OSMOOC course and outreach initiatives
 
 cons:
-- we have a backup of the content on Github - please note that many changes and additions were made directly on the Eliademy platform and thus will be lost
+- we have a backup of the content on Github - please note that many changes and additions were made directly on the Eliademy platform and thus will be lost (who said this? I am quite sure this was not the case)
