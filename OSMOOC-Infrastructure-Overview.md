@@ -8,9 +8,9 @@
 * collection of secondary domains including `.org` and `.net` registered with namecheap.com, will expire Dec 2020/Jan 2021
 
 ### E-Mail
-* hosted with reclaimhosting, install of RoundCoube open source-Mailer
+* hosted with reclaimhosting, install of RoundCube open source-Mailer
 * existing addresses: info@opensciencemooc.eu and coc@opensciencemooc.eu
-* TechC: Toby, access to emails, see [December 2019 Community Update](https://opensciencemooc.eu/community_update/2019/12/17/comm-update/)
+* TechC: Toby; access to email accounts, see [December 2019 Community Update](https://opensciencemooc.eu/community_update/2019/12/17/comm-update/)
 
 ## Twitter
 * ...
@@ -18,7 +18,6 @@
 ## Slack channel
 * check workspace Admin and Owner status
 * check integrations 
-* experimental plans included self-hosted open source-alternative [Huginn](https://github.com/huginn/huginn) to link this instead with Mattermost (see experimental below) once productive
 
 ## Community Calendar
 * https://cal.opensciencemooc.eu (used to be cal.flavoursofopen.science)
@@ -26,7 +25,8 @@
    * anyone can add events, how-to see https://cal.opensciencemooc.eu/about/
 * hosted with Toby's personal reclaimhosting account
 * new events on the Community Calendar are automatically published to #event channel via commercial if-this-then-that service [Zapier](https://zapier.com/home) (setup by Toby)
-* plans to also link to Twitter for wider dissemination of new events via Zapier 
+* plans to also link to Twitter for wider dissemination of new events via Zapier
+* experimental plans included setup of self-hosted open source-alternative [Huginn](https://github.com/huginn/huginn) to have own IFTTT service and link this instead with Mattermost & Twitter (see experimental below) once productive
 
 ## DigitalOcean
 * One-year free sponsorship under their Open Source tier, running through Feb 2021
