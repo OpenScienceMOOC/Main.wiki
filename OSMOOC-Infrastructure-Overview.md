@@ -7,7 +7,7 @@
 * currently registered with GoDaddy, domain pointed to reclaimhosting nameservers, administered by Toby
 * collection of secondary domains including `.org` and `.net` registered with namecheap.com, will expire Dec 2020/Jan 2021
 
-### E-Mail
+## E-Mail
 * hosted with reclaimhosting, install of RoundCube open source-Mailer
 * existing addresses: info@opensciencemooc.eu and coc@opensciencemooc.eu
 * TechC: Toby; access to email accounts, see [December 2019 Community Update](https://opensciencemooc.eu/community_update/2019/12/17/comm-update/)
