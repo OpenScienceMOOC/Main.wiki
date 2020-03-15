@@ -1,7 +1,3 @@
-## Mailchimp / Tinyletter
-* https://tinyletter.com/
-* Mailing list subscription field on [OSMOOC main page](https://opensciencemooc.eu) 
-
 ## Domain
 * Main domain: https://opensciencemooc.eu
 * currently registered with GoDaddy, domain pointed to reclaimhosting nameservers, administered by Toby
@@ -11,6 +7,15 @@
 * hosted with reclaimhosting, install of RoundCube open source-Mailer
 * existing addresses: info@opensciencemooc.eu and coc@opensciencemooc.eu
 * TechC: Toby; access to email accounts, see [December 2019 Community Update](https://opensciencemooc.eu/community_update/2019/12/17/comm-update/)
+
+## Mailchimp / Tinyletter
+* https://tinyletter.com/
+* Mailing list subscription field on [OSMOOC main page](https://opensciencemooc.eu) 
+
+## HerokuApp
+* https://osmooc.herokuapp.com/
+* = automated sign-up for the Slack channel
+* *who has access to this?*
 
 ## Twitter
 * ...
