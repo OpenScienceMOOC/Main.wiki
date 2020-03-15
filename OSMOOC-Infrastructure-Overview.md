@@ -1,5 +1,3 @@
-# OSMOOC Infrastructure Overview 
-
 ## Mailchimp / Tinyletter
 * https://tinyletter.com/
 * Mailing list subscription field on [OSMOOC main page](https://opensciencemooc.eu) 
