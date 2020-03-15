@@ -15,7 +15,8 @@
 ## HerokuApp
 * https://osmooc.herokuapp.com/
 * = automated sign-up for the Slack channel
-* *who has access to this?*
+* https://open-science-mooc-invite.herokuapp.com/ (GitHub Invite To OpenScienceMOOC)?
+* *who has admin access to either of these?*
 
 ## Twitter
 * ...
