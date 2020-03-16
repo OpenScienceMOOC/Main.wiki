@@ -19,7 +19,8 @@
 * *who has admin access to either of these?*
 
 ## Twitter
-* ...
+* https://twitter.com/OpenScienceMOOC
+* Lisa and Erzsébet
 
 ## Slack channel
 * check workspace Admin and Owner status
