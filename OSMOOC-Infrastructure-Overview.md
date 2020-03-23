@@ -23,7 +23,7 @@
 * Lisa and Erzsébet
 
 ## Slack channel
-* check workspace Admin and Owner status
+* check workspace Admin and Owner status: Paola and Jon !! are owners. 18 admins (julien, danny, rutger,... https://openmooc-ers.slack.com/admin)
 * check integrations 
 
 ## Community Calendar
