@@ -1,3 +1,7 @@
+## Money
+
+* TIB is managing the donation made by codeocean, about 1400 € left (April 2020), contact lambert heller for questions.
+
 ## Domain
 * Main domain: https://opensciencemooc.eu
 * currently registered with GoDaddy, domain pointed to reclaimhosting nameservers, administered by Toby
@@ -6,7 +10,11 @@
 ## E-Mail
 * hosted with reclaimhosting, install of RoundCube open source-Mailer
 * existing addresses: info@opensciencemooc.eu and coc@opensciencemooc.eu
-* TechC: Toby; access to email accounts, see [December 2019 Community Update](https://opensciencemooc.eu/community_update/2019/12/17/comm-update/)
+* TechC: Toby; access to email accounts, see [December 2019 Community Update](https://opensciencemooc.eu/community_update/2019/12/17/comm-update/): Lisa Hehnke, Jo Havemann, Tobias Steiner
+
+NB attached to this email account:
+    - youtube
+    - ...
 
 ## Mailchimp / Tinyletter
 * https://tinyletter.com/
@@ -55,7 +63,7 @@
 ## YouTube
 * The OSMOOC does have a YouTube channel at https://www.youtube.com/channel/UCuRYnv28aGLz6iyxduJhf9g
 * 324 subscribers, 27 videos so far
-* Login details `?`
+* Login details: attached to the email address
 
 ## experimental Mattermost install
 * running on [EGI servers](https://marketplace.egi.eu/42-applications-on-demand) that were thought to be part of an initiative to bring this closer to EOSC, Toby has details re: server hosting, will shut down within the next few weeks (April 2020)
