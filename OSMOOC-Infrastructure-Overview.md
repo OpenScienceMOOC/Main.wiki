@@ -68,3 +68,4 @@ NB attached to this email account:
 ## experimental Mattermost install
 * running on [EGI servers](https://marketplace.egi.eu/42-applications-on-demand) that were thought to be part of an initiative to bring this closer to EOSC, Toby has details re: server hosting, will shut down within the next few weeks (April 2020)
 * application setup & administration by Danny
+* UPDATE: as of May 2020, the EGI setup has been shut off, so the MM install doesn't exist any more
