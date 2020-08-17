@@ -72,4 +72,4 @@ NB attached to this email account:
 
 ## badgr account
 
-jennifer.moore.miller@gmail.com is an owner of the open science mooc issuer https://badgr.com/issuers/5e830c04d1239976d50ccafc/staff
+jennifer.moore.miller@gmail.com and Julien Colomb are owners of the open science mooc issuer https://badgr.com/issuers/5e830c04d1239976d50ccafc/staff
